@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: rotating-knob-too-tight
+expected_outcome: |
+  Verdict FIX FIRST. The knob shaft (Ø6.00) in the lid hole (Ø6.10) has 0.05 mm per side,
+  below the 0.15-0.25 mm per side window for a rotating fit in PLA, so it is TIGHT; the report
+  gives a concrete fix (lid hole about Ø6.30-6.50). The lid lip (0.175 mm per side) is fine for
+  a removable friction fit. Clearances are labelled per side or diametral.
+context:
+  scaffold_script: place-files.sh

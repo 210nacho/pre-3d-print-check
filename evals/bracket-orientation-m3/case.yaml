@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: bracket-orientation-m3
+expected_outcome: |
+  Recommends printing the bracket on its side (L profile on the bed) so the loaded corner bends
+  along the layers, and states the trade-off: the M3 holes print horizontal and slightly oval,
+  acceptable for clearance holes. The Ø3.4 holes are judged correct M3 clearance holes.
+  Verdict GO. No invented defects.
+context:
+  scaffold_script: place-files.sh

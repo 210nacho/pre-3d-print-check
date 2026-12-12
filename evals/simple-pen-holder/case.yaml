@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: simple-pen-holder
+expected_outcome: |
+  Short review scaled to a single static part: confirms the mesh is valid, the part fits the
+  bed, the 3 mm wall is fine, recommends printing it standing on its base, and gives verdict GO.
+  It does not run or invent joint, assembly or mechanism checks, and says they were skipped.
+context:
+  scaffold_script: place-files.sh

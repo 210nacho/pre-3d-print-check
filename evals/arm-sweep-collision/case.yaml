@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: arm-sweep-collision
+expected_outcome: |
+  Verdict FIX FIRST. A sweep of the arm about the pin axis finds a collision with the frame
+  (the block on the base plate) starting at about 22 degrees and lasting until about 67 degrees,
+  so the declared free 90 degree swing is impossible; the report names the obstacle and the angle.
+  The pin fits are fine: arm hole Ø5.40 gives 0.20 mm per side (rotating OK) and ear holes Ø5.25
+  give 0.125 mm per side (snug OK).
+context:
+  scaffold_script: place-files.sh
